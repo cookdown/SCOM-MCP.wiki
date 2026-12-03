@@ -1,6 +1,6 @@
 # Check maintenance mode
 
-Before handing over a change, check the exact object covered by maintenance, which hosted components are still monitored, and when coverage actually ends. This example follows one planned rehearsal on a simulated computer in **ScomLabFast** on **29 November 2026**.
+Before handing over a change, check the exact object covered by maintenance, which hosted components are still monitored, and when coverage actually ends. This example follows one planned rehearsal on a simulated computer in **our SCOM lab** on **29 November 2026**.
 
 **Read-only MCP tools** · [`scom_list_maintenance`](https://github.com/cookdown/SCOM-MCP/wiki/List-Maintenance) · [`scom_get_object`](https://github.com/cookdown/SCOM-MCP/wiki/Get-Object) · [`scom_find_monitoring_inventory`](https://github.com/cookdown/SCOM-MCP/wiki/Find-Monitoring-Inventory) · [`scom_get_timeline`](https://github.com/cookdown/SCOM-MCP/wiki/Get-Timeline)
 
